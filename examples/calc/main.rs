@@ -4,6 +4,7 @@ use salsa::Database as Db;
 
 mod compile;
 mod db;
+mod interpreter;
 mod ir;
 mod parser;
 mod type_check;
