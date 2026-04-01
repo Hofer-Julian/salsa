@@ -6,8 +6,6 @@ title = "Salsa"
 [build]
 create-missing = false
 
-[preprocess.links]
-
 [output.html]
 additional-css =["mermaid.css"]
 additional-js =["mermaid.min.js", "mermaid-init.js"]
